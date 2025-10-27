@@ -1,0 +1,8 @@
+/* Minimal styles so layout is usable even without Tailwind.
+If you want Tailwind, follow Tailwind + Vite setup and replace this file.
+*/
+* { box-sizing: border-box; }
+body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background: #f8fafc; color:#0f172a; }
+.container { max-width: 900px; margin: 28px auto; padding: 16px; background: #fff; border-radius: 12px; box-shadow: 0 10px 25px rgba(2,6,23,0.08); }
+button { cursor: pointer; }
+input, textarea { font: inherit; }
